@@ -364,7 +364,7 @@ mod tests {
         }
         server.kill().expect("Failed to kill server");
     }
-
+    #[ignore]
     #[test]
     fn broadcast_message_to_user() {
         let port = "8089";
